@@ -47,6 +47,7 @@ body:before{
 }
 .hero-image{
   border:11px solid #fff;
+  background:#d6c1eb;
   outline:3px dashed #d9c2ed;
   outline-offset:7px;
   transform:rotate(1.5deg);
