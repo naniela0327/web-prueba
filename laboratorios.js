@@ -57,7 +57,99 @@ const laboratoriosAdicionales = {
     context: 'Laboratorio 9 · PIAR para educación preescolar.',
     focus: 'El plan se construye con la familia y el equipo educativo. Recoge fortalezas e intereses, metas, apoyos y ajustes; también contempla articulación con otros servicios y seguimiento periódico.',
     norm: 'Decreto 1421 de 2017 · Educación inclusiva y ajustes razonables.',
-    note: 'Por confidencialidad no se publican datos personales ni información de salud del caso incluido en el documento.'
+    note: 'Síntesis visual de un ejemplo académico ficticio. Se omiten datos de identificación, información clínica y firmas; esta guía no reemplaza la valoración ni el PIAR acordado para cada estudiante.',
+    piarSections: [
+      {
+        id:'piar-contexto', title:'Contexto, fortalezas y barreras', intro:'Reconocer intereses y condiciones del entorno permite definir apoyos pertinentes.',
+        cards:[
+          {title:'Fortalezas e intereses', text:'Curiosidad, disposición para colaborar e interés por la música, los animales, los vehículos de juguete y la pintura.', tag:'Punto de partida'},
+          {title:'Entorno familiar', text:'La familia acompaña el proceso; las conversaciones, canciones, cuentos y juegos compartidos son oportunidades cotidianas de aprendizaje.', tag:'Participación'},
+          {title:'Entorno educativo', text:'Aula multigrado con recursos didácticos básicos. Las consignas visuales, los materiales concretos y los grupos pequeños apoyan la participación.', tag:'Contexto'},
+          {title:'Barreras del contexto', text:'El ruido, las instrucciones extensas, los ritmos distintos y el acceso limitado a materiales o apoyos pueden dificultar la participación.', tag:'Aspectos por atender'}
+        ]
+      },
+      {
+        id:'piar-dimensiones', title:'Valoración pedagógica por dimensiones', intro:'Una mirada integral identifica capacidades y apoyos posibles, sin reducir al estudiante a una dificultad.',
+        cards:[
+          {title:'Comunicativa', text:'Comprende mensajes sencillos y se comunica con palabras, frases breves y gestos. Conviene ofrecer tiempo para responder y enriquecer el vocabulario en situaciones cotidianas.', tag:'Lenguaje y comunicación'},
+          {title:'Cognitiva', text:'Explora colores, tamaños y agrupaciones. Las consignas cortas, la repetición y los apoyos visuales favorecen la atención y la comprensión.', tag:'Exploración y pensamiento'},
+          {title:'Corporal', text:'Participa en juegos de movimiento y está desarrollando mayor control en actividades manuales y de autonomía.', tag:'Movimiento y autonomía'},
+          {title:'Socioafectiva', text:'Disfruta el vínculo con adultos y puede requerir acompañamiento para integrarse al juego compartido y expresar lo que necesita.', tag:'Vínculos y participación'},
+          {title:'Estética', text:'Las canciones, rondas, pintura y modelado son lenguajes motivadores para expresarse y crear.', tag:'Arte y expresión'},
+          {title:'Ética', text:'Las rutinas breves y los recordatorios amables apoyan la convivencia, el cuidado de materiales y la participación.', tag:'Convivencia'}
+        ]
+      },
+      {
+        id:'piar-metas', title:'Metas e indicadores de aprendizaje', intro:'Las metas se acuerdan con el equipo y se revisan de acuerdo con el progreso y las necesidades observadas.',
+        cards:[
+          {title:'Comunicación cotidiana', text:'Ampliar la claridad del habla en interacciones de juego y rutina.', detail:'Indicador: comunicar palabras de uso frecuente con mayor claridad.', tag:'Corto plazo'},
+          {title:'Vocabulario y expresión', text:'Incorporar nombres de objetos, animales, alimentos y elementos del entorno.', detail:'Indicador: construir frases de tres o cuatro palabras.', tag:'Mediano plazo'},
+          {title:'Atención e instrucciones', text:'Fortalecer la participación en actividades guiadas.', detail:'Indicador: sostener la atención y seguir consignas de dos pasos con apoyo visual.', tag:'Mediano plazo'},
+          {title:'Motricidad y exploración', text:'Desarrollar control en actividades de soplo, manipulación y creación.', detail:'Indicador: participar en juegos de labios y lengua, rasgar, modelar o ensartar con control creciente.', tag:'Corto plazo'},
+          {title:'Juego con pares', text:'Aumentar la participación en juegos compartidos.', detail:'Indicador: integrarse, esperar turnos y expresar necesidades con palabras o gestos.', tag:'Mediano plazo'},
+          {title:'Expresión artística', text:'Usar lenguajes artísticos para comunicar ideas y emociones.', detail:'Indicador: participar en canciones, rondas, dibujo o modelado y compartir su producción.', tag:'Corto plazo'}
+        ]
+      },
+      {
+        id:'piar-ajustes', title:'Ajustes razonables', intro:'Los apoyos se aplican en el contexto y se revisan para mantener la participación en los propósitos comunes.',
+        cards:[
+          {title:'Comunicativos', text:'Hablar de frente y a la altura del estudiante; modelar palabras sin señalar errores; dar tiempo para responder y reconocer gestos como comunicación.', tag:'Responsable: docente'},
+          {title:'Didácticos y metodológicos', text:'Dar consignas cortas con gestos o imágenes; aprender mediante el juego, objetos del entorno y grupos pequeños.', tag:'Responsable: docente'},
+          {title:'Curriculares', text:'Flexibilizar la duración y complejidad de las actividades, priorizando experiencias de lenguaje, movimiento y socialización sin cambiar los propósitos del grupo.', tag:'Responsables: docente y directivo'},
+          {title:'Organización y rutinas', text:'Ubicar cerca del docente, reducir ruido durante actividades orales y anticipar la jornada con una agenda visual.', tag:'Responsable: docente'},
+          {title:'Evaluativos', text:'Observar el progreso individual mediante registros y producciones; aceptar respuestas orales, gestuales o gráficas.', tag:'Responsable: docente'},
+          {title:'Apoyo familiar e institucional', text:'Mantener comunicación periódica con la familia y coordinar los apoyos pedagógicos disponibles.', tag:'Responsables: docente, directivo y familia'}
+        ]
+      },
+      {
+        id:'piar-estrategias', title:'Estrategias y actividades sugeridas', intro:'Propuestas breves y lúdicas que pueden adaptarse a los intereses y al contexto.',
+        cards:[
+          {title:'Juegos de soplo', text:'Soplar plumas, burbujas o bolitas de algodón por una pista.', tag:'5–10 min · frecuente'},
+          {title:'Gestos frente al espejo', text:'Imitar expresiones, mover la lengua, inflar las mejillas y lanzar besos como juego.', tag:'5 min · frecuente'},
+          {title:'Sonidos del entorno', text:'Reconocer sonidos de lluvia, viento, animales e instrumentos sencillos.', tag:'3 veces por semana'},
+          {title:'Rimas y canciones', text:'Cantar rondas y recitar rimas breves con gestos y repetición natural.', tag:'Frecuente'},
+          {title:'Cuentos con imágenes', text:'Narrar historias ilustradas, nombrar personajes y conversar sobre lo que se observa.', tag:'10–15 min · frecuente'},
+          {title:'Juego simbólico', text:'Representar escenas conocidas, como la tienda, la cocina, la huerta o la finca.', tag:'3 veces por semana'},
+          {title:'Arte y motricidad fina', text:'Rasgar, pegar, modelar, ensartar y dibujar mientras se conversa sobre la creación.', tag:'3 veces por semana'}
+        ]
+      },
+      {
+        id:'piar-familia', title:'Participación y acuerdos con la familia', intro:'La familia elige cómo participar y aporta saberes, intereses y observaciones del proceso.',
+        cards:[
+          {title:'Conversar y leer', text:'Compartir a diario un momento de conversación, cuento, canción o juego, usando frases claras y sin presionar la expresión.', tag:'En casa'},
+          {title:'Acompañar las actividades', text:'Realizar juegos breves propuestos por el equipo educativo y compartir qué despierta el interés del estudiante.', tag:'En casa'},
+          {title:'Comunicación con la escuela', text:'Mantener un canal periódico para intercambiar observaciones y acordar apoyos coherentes entre casa y aula.', tag:'Familia y escuela'},
+          {title:'Participar en revisiones', text:'Asistir a los encuentros de seguimiento y aportar decisiones sobre los apoyos y próximos pasos.', tag:'Cada periodo'}
+        ]
+      },
+      {
+        id:'piar-articulacion', title:'Articulación y apoyos', intro:'La coordinación se realiza con autorización familiar y según las necesidades identificadas por el equipo.',
+        cards:[
+          {title:'Apoyos de comunicación', text:'Consultar los servicios profesionales pertinentes cuando se requiera orientación para lenguaje y comunicación.', tag:'Según necesidad'},
+          {title:'Acompañamiento integral', text:'Considerar otros apoyos profesionales si la valoración pedagógica y el equipo lo estiman pertinente.', tag:'Según valoración'},
+          {title:'Apoyos educativos', text:'Solicitar orientación y recursos pedagógicos disponibles en la institución o en la Secretaría de Educación.', tag:'Gestión institucional'},
+          {title:'Coordinación', text:'Definir responsables, acuerdos y canales de comunicación con la familia, evitando duplicar o contradecir apoyos.', tag:'Trabajo conjunto'}
+        ]
+      },
+      {
+        id:'piar-seguimiento', title:'Seguimiento y evaluación', intro:'El plan se revisa al cierre de cada periodo y se actualiza cuando cambian las necesidades o los apoyos.',
+        cards:[
+          {title:'Primer periodo', text:'Registrar adaptación a las rutinas, participación, intereses y apoyos visuales que facilitan el aprendizaje.', tag:'Observar y documentar'},
+          {title:'Segundo periodo', text:'Revisar avances en comunicación, atención y participación; ajustar la duración y variedad de las actividades.', tag:'Valorar ajustes'},
+          {title:'Tercer periodo', text:'Observar el juego con pares, la comprensión de consignas y la respuesta a los apoyos acordados.', tag:'Acordar próximos pasos'},
+          {title:'Cuarto periodo', text:'Sintetizar aprendizajes, apoyos eficaces y aspectos por fortalecer para planear la continuidad educativa.', tag:'Actualizar el plan'}
+        ]
+      },
+      {
+        id:'piar-corresponsables', title:'Corresponsables del plan', intro:'Los acuerdos se construyen y revisan en equipo. Esta síntesis omite nombres, datos de contacto y firmas.',
+        cards:[
+          {title:'Familia o acudiente', text:'Comparte intereses, observaciones y decisiones sobre los apoyos.'},
+          {title:'Docente de aula', text:'Implementa ajustes, observa el aprendizaje y documenta avances.'},
+          {title:'Directivo docente', text:'Apoya la gestión de recursos y la articulación institucional.'},
+          {title:'Apoyos pedagógicos', text:'Orientan estrategias y participan en la revisión cuando están disponibles.'}
+        ]
+      }
+    ]
   },
   virtualidad: {
     name: 'Virtualidad', icon: '💻', class: 'green',
