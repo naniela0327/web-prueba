@@ -39,7 +39,7 @@ const laboratoriosAdicionales = {
     norm: 'Ley 115 de 1994 · Decreto 804 de 1995 · Educación intercultural y participación comunitaria.',
     videos: [
       {id: 'kYJFShalzjU', title: 'Celebración del Día de Muertos del pueblo inga · video 1'},
-      {id: 'q3rCghUMjoI', title: 'Celebración del Día de Muertos del pueblo inga · video 2'}
+      {id: 'q3rCghUMjoI', title: 'Institución educativa rural bilingüe inga Iachai Wasi Carlos Tamabioy Santiago Putumayo'}
     ]
   },
   raices: {
