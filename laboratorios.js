@@ -12,7 +12,7 @@ const laboratoriosAdicionales = {
     context: 'Laboratorio 4 · Ludoteca del Parque Arví, Medellín.',
     focus: 'El mediador observa, propone y acompaña el juego respetando la iniciativa de cada niña y niño.',
     norm: 'Convención sobre los Derechos del Niño, artículo 31 · Derecho al juego.',
-    note: 'El documento presenta conjuntamente los laboratorios 4 y 5 y sus dos fichas; ambas están disponibles en los dos espacios.',
+    note: 'Las fichas 01 y 02 se presentan en los laboratorios 4 y 5; la ficha 03 recoge la Fiesta de la Diversidad Cultural.',
     videos: [
       {id: 'vV3jns3KI1o', title: 'Ludoteca del Parque Arví · video 1'},
       {id: 'KRGMQhv71iA', title: 'Ludoteca del Parque Arví · video 2'}
@@ -246,3 +246,21 @@ const experienciasAdicionales = [
 experienciasAdicionales.push(...experienciasAdicionales.filter(x => x.lab === 'ludoteca').map(x => ({
   ...x, id: x.id.replace('-ludoteca', '-cultura'), lab: 'cultura'
 })));
+
+experienciasAdicionales.push({
+  id:'diversidad-ludoteca', lab:'ludoteca', n:'03', title:'14.ª Fiesta de la Diversidad Cultural', dim:'Identidad y expresión cultural', age:'Niñas, niños y personas adultas',
+  place:'Parque de los Deseos, Medellín.',
+  situation:'El 24 y 25 de octubre de 2026 se realizó la 14.ª Fiesta de la Diversidad Cultural, un evento de la Alcaldía de Medellín con entrada libre.',
+  question:'¿Cómo pueden el juego y las experiencias culturales favorecer la identidad, la expresión y el reconocimiento del entorno?',
+  purpose:'Reconocer las oportunidades de expresión, juego e identidad que ofrece la participación infantil en la diversidad cultural.',
+  rectoras:'Juego, arte y exploración del medio.', materials:'Los materiales dependen de cada taller o actividad.',
+  start:'La fiesta se realizó durante dos días, de 10:00 a. m. a medianoche, con entrada libre.',
+  explore:'La programación incluyó más de 30 actividades para niños y adultos: conciertos, talleres, juegos y una muestra de artesanías indígenas.',
+  create:'El domingo 25 se anunciaron las experiencias infantiles Hilos mágicos, Quitapesares, La ciudad que soñamos y ¡Así soy yo!',
+  close:'Los juegos tradicionales y talleres estuvieron disponibles para la infancia ambos días.',
+  family:'La programación estuvo dirigida a niños y adultos.',
+  duration:'24 y 25 de octubre de 2026, de 10:00 a. m. a medianoche.', evidence:'Imagen compartida de la Fiesta de la Diversidad Cultural.',
+  adapt:'La información compartida no especifica adaptaciones para las actividades.',
+  care:'Se recomienda el acompañamiento de una persona adulta y seguir las indicaciones de cada actividad.',
+  articulation:'Alcaldía de Medellín y programación cultural del Parque de los Deseos.'
+});
