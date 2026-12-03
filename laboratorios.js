@@ -151,17 +151,46 @@ const laboratoriosAdicionales = {
       }
     ]
   },
+  museo: {
+    name: 'Salida pedagógica', icon: '🏺', class: 'purple',
+    desc: 'Una experiencia de exploración, arte y reconocimiento del patrimonio cultural de Nariño en el Museo del Oro.',
+    context: 'Laboratorio 10 · «Descubrimos los tesoros de nuestros ancestros» · Museo del Oro Nariño, Pasto.',
+    focus: 'Planeación para Transición (5 a 6 años) en Pasto. El horario informado es de martes a sábado, de 10:00 a. m. a 5:00 p. m. Confirma con el museo el horario vigente, la disponibilidad de mediación para grupos, la ubicación y las condiciones de ingreso antes de definir la fecha. El cronograma del documento es orientativo y debe ajustarse: propone llegada y recorrido desde las 9:00 a. m., antes del horario de apertura indicado.',
+    norm: 'Bases Curriculares para la Educación Inicial y Preescolar (MEN) · Derecho de la niñez al juego, la participación y la vida cultural.',
+    link: {url: 'https://www.google.com/maps/search/?api=1&query=Museo+del+Oro+Nari%C3%B1o+Pasto', label: 'Ubicación del Museo del Oro Nariño en Google Maps'}
+  },
   virtualidad: {
     name: 'Virtualidad', icon: '💻', class: 'green',
     desc: 'Una clase virtual activa para explorar el movimiento y los hábitos de vida saludable en familia.',
-    context: 'Laboratorio 10 · Clase virtual para niñas y niños de 4 a 6 años.',
-    focus: 'La pantalla guía una sesión breve de juego y movimiento con acompañamiento adulto. Se propone explorar la coordinación y el equilibrio usando materiales cotidianos como cojines, cuerdas, pelotas de tela o cajas.',
+    context: 'Laboratorio 11 · Clase virtual para niñas y niños de 4 a 6 años.',
+    focus: 'La clase virtual propone juego y movimiento con acompañamiento adulto para explorar la coordinación, el equilibrio y la actividad física junto a la familia.',
     norm: 'Código de la Infancia y la Adolescencia, artículo 30 · Bases curriculares para la educación inicial y preescolar.',
-    note: 'El documento presenta la clase y sus propósitos, pero no incluye fichas ni un enlace de video para este laboratorio.'
+    note: 'El documento presenta la fundamentación y los propósitos de la clase y adjunta el video; no detalla una secuencia escrita de actividades ni la duración exacta.',
+    videos: [
+      {id: 'UI9HhrDWL3c', title: 'Clase virtual: movimiento y actividad física para niñas y niños de 4 a 6 años'}
+    ]
   }
 };
 
 const experienciasAdicionales = [
+  {
+    id:'tesoros-museo', lab:'museo', n:'01', title:'Descubrimos los tesoros de nuestros ancestros', dim:'Comunicativa, cognitiva, estética, socioafectiva y corporal', age:'Transición · 5 a 6 años',
+    place:'Museo del Oro Nariño, Pasto. Horario informado en la planeación: martes a sábado, 10:00 a. m. a 5:00 p. m.; confirmar vigencia, ubicación y condiciones de ingreso directamente con el museo.',
+    situation:'La salida propone acercar al grupo de Transición al patrimonio cultural de Nariño mediante una visita pedagógica al Museo del Oro.',
+    question:'¿Cómo vivían y qué creaban las personas que habitaron Nariño hace mucho tiempo?',
+    purpose:'Propiciar el reconocimiento y la valoración del patrimonio cultural de Nariño mediante una salida pedagógica.',
+    rectoras:'Exploración del medio, arte, literatura y juego.', materials:'Recursos pedagógicos y logísticos contemplados en la planeación; verificar su disponibilidad antes de la salida.',
+    start:'Antes de la visita: preparar al grupo para conocer el propósito de la salida y coordinar con las familias y la institución las autorizaciones y condiciones logísticas previstas.',
+    explore:'Durante la visita: realizar la experiencia pedagógica en el Museo del Oro, con acompañamiento del equipo educativo. La mediación del museo depende de disponibilidad y debe confirmarse previamente.',
+    create:'Después de la visita: propiciar el diálogo y la expresión sobre la experiencia, y documentar los aprendizajes de acuerdo con la evaluación prevista en la planeación.',
+    close:'El cronograma original propone llegar e iniciar el recorrido a las 9:00 a. m.; el horario informado del museo comienza a las 10:00 a. m. Confirmar si el grupo puede ingresar antes o ajustar el itinerario antes de comunicarlo a las familias.',
+    family:'Informar a las familias el propósito, la fecha y las condiciones de la salida, y recoger las autorizaciones correspondientes antes de realizarla.',
+    duration:'Definir la duración de la jornada según el cronograma ajustado y la cita confirmada con el museo.',
+    evidence:'Aplicar los criterios de valoración previstos en la planeación y documentar la participación y los aprendizajes del grupo.',
+    adapt:'Ajustar el recorrido y los apoyos a la edad y las necesidades del grupo, en coordinación con el equipo educativo y el museo.',
+    care:'Aplicar las medidas de gestión de riesgos y las responsabilidades definidas en la planeación. Confirmar transporte, supervisión, contactos de emergencia y contingencias antes de la salida.',
+    articulation:'Coordinar con las directivas de la institución, las familias y el museo. Confirmar horario, mediación, condiciones de ingreso y transporte antes de definir la fecha.'
+  },
   {
     id:'arrullo-reclusion', lab:'reclusion', n:'01', title:'La voz de mamá es mi arrullo', dim:'Socioafectiva', age:'0 a 12 meses y gestantes',
     place:'Espacio de primera infancia del servicio DIER, con tapete y luz autorizada.',
