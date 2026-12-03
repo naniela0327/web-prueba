@@ -13,7 +13,6 @@ const laboratoriosAdicionales = {
     focus: 'El mediador observa, propone y acompaña el juego respetando la iniciativa de cada niña y niño.',
     norm: 'Convención sobre los Derechos del Niño, artículo 31 · Derecho al juego.',
     note: 'El documento presenta conjuntamente los laboratorios 4 y 5 y sus dos fichas; ambas están disponibles en los dos espacios.',
-    link: {url: 'https://www.canva.com/design/DAHZ5gYZMfc/g8ET58jirmlk35tYHidBGQ/edit?ui=e30', label: 'Abrir presentación de la ludoteca (enlace de edición; puede requerir autorización)'},
     videos: [
       {id: 'vV3jns3KI1o', title: 'Ludoteca del Parque Arví · video 1'},
       {id: 'KRGMQhv71iA', title: 'Ludoteca del Parque Arví · video 2'}
