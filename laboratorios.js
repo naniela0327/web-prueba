@@ -14,7 +14,10 @@ const laboratoriosAdicionales = {
     norm: 'Convención sobre los Derechos del Niño, artículo 31 · Derecho al juego.',
     note: 'El documento presenta conjuntamente los laboratorios 4 y 5 y sus dos fichas; ambas están disponibles en los dos espacios.',
     link: {url: 'https://www.canva.com/design/DAHZ5gYZMfc/g8ET58jirmlk35tYHidBGQ/edit?ui=e30', label: 'Abrir presentación de la ludoteca (enlace de edición; puede requerir autorización)'},
-    videos: [{id: 'vV3jns3KI1o', title: 'Video explicativo de la ludoteca del Parque Arví'}]
+    videos: [
+      {id: 'vV3jns3KI1o', title: 'Ludoteca del Parque Arví · video 1'},
+      {id: 'KRGMQhv71iA', title: 'Ludoteca del Parque Arví · video 2'}
+    ]
   },
   cultura: {
     name: 'Centros culturales y recreativos', icon: '🎭', class: 'purple',
