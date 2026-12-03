@@ -532,6 +532,8 @@ nav button:hover{transform:translateY(-1px)}
 .contact-label{color:var(--muted);font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
 .contact-method strong{margin:3px 0;color:var(--deep);font:800 clamp(17px,2vw,22px) 'Baloo 2';overflow-wrap:anywhere}
 .contact-action{color:var(--purple);font-size:13px;font-weight:900}
+.contact-actions{display:flex;flex-wrap:wrap;gap:6px 16px}
+.contact-action-secondary{color:var(--muted);font-size:12px}
 @keyframes contactHands{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}
 @media(max-width:700px){
   .contact-closure{grid-template-columns:1fr;gap:20px;padding:24px;border-radius:26px}
