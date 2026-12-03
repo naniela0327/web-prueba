@@ -7,9 +7,9 @@ const laboratoriosAdicionales = {
     norm: 'Derechos de la primera infancia · Servicio Desarrollo Infantil en Establecimientos de Reclusión (DIER) · Derecho al juego y a la vida cultural.'
   },
   ludoteca: {
-    name: 'Ludoteca', icon: '🧩', class: 'green',
-    desc: 'Juego libre, lectura y creación compartida en espacios lúdicos acompañados por mediadores.',
-    context: 'Laboratorio 4 · Ludoteca del Parque Arví, Medellín.',
+    name: 'Ludoteca, centros culturales y recreativos', icon: '🧩', class: 'green',
+    desc: 'Juego, lectura, creación y experiencias culturales compartidas en espacios lúdicos y comunitarios.',
+    context: 'Laboratorio 4 · Ludoteca del Parque Arví y espacios culturales y recreativos de Medellín.',
     focus: 'El mediador observa, propone y acompaña el juego respetando la iniciativa de cada niña y niño.',
     norm: 'Convención sobre los Derechos del Niño, artículo 31 · Derecho al juego.',
     note: 'Las fichas 01 y 02 se presentan en los laboratorios 4 y 5; la ficha 03 recoge la Fiesta de la Diversidad Cultural.',
@@ -248,7 +248,7 @@ experienciasAdicionales.push(...experienciasAdicionales.filter(x => x.lab === 'l
 })));
 
 experienciasAdicionales.push({
-  id:'diversidad-ludoteca', lab:'ludoteca', n:'03', title:'14.ª Fiesta de la Diversidad Cultural', dim:'Identidad y expresión cultural', age:'Niñas, niños y personas adultas',
+  id:'diversidad-ludoteca', lab:'ludoteca', section:'cultura', n:'03', title:'14.ª Fiesta de la Diversidad Cultural', dim:'Identidad y expresión cultural', age:'Niñas, niños y personas adultas',
   place:'Parque de los Deseos, Medellín.',
   situation:'El 24 y 25 de octubre de 2026 se realizó la 14.ª Fiesta de la Diversidad Cultural, un evento de la Alcaldía de Medellín con entrada libre.',
   question:'¿Cómo pueden el juego y las experiencias culturales favorecer la identidad, la expresión y el reconocimiento del entorno?',
