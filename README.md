@@ -21,5 +21,4 @@ El workflow ya incluye `pages: write`, `id-token: write` y el auto-enable de Pag
 - Videos de YouTube disponibles en los laboratorios correspondientes. El enlace de Raíces de colores es de edición y puede requerir autorización.
 - El laboratorio PIAR organiza las tablas pedagógicas en tarjetas por sección; omite datos identificables, clínicos y firmas del ejemplo académico ficticio.
 - Fichas con situación, pregunta, propósito, actividades, materiales, duración, adaptaciones, evidencia, familia y cuidado.
-- Evidencias visuales organizadas a partir de las 16 láminas de la presentación.
 - Fotografía de Ruth tomada de la portada original.
