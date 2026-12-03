@@ -7,12 +7,11 @@ const laboratoriosAdicionales = {
     norm: 'Derechos de la primera infancia · Servicio Desarrollo Infantil en Establecimientos de Reclusión (DIER) · Derecho al juego y a la vida cultural.'
   },
   ludoteca: {
-    name: 'Ludoteca, centros culturales y recreativos', icon: '🧩', class: 'green',
-    desc: 'Juego, lectura, creación y experiencias culturales compartidas en espacios lúdicos y comunitarios.',
-    context: 'Laboratorio 4 · Ludoteca del Parque Arví y espacios culturales y recreativos de Medellín.',
+    name: 'Ludoteca', icon: '🧩', class: 'green',
+    desc: 'Juego libre, lectura y creación compartida en espacios lúdicos acompañados por mediadores.',
+    context: 'Laboratorio 4 · Ludoteca del Parque Arví, Medellín.',
     focus: 'El mediador observa, propone y acompaña el juego respetando la iniciativa de cada niña y niño.',
     norm: 'Convención sobre los Derechos del Niño, artículo 31 · Derecho al juego.',
-    note: 'Las fichas 01 y 02 se presentan en los laboratorios 4 y 5; la ficha 03 recoge la Fiesta de la Diversidad Cultural.',
     videos: [
       {id: 'vV3jns3KI1o', title: 'Ludoteca del Parque Arví · video 1'},
       {id: 'KRGMQhv71iA', title: 'Ludoteca del Parque Arví · video 2'}
@@ -23,8 +22,7 @@ const laboratoriosAdicionales = {
     desc: 'Espacios para jugar, crear y reconocer la diversidad cultural junto a las familias y la comunidad.',
     context: 'Laboratorio 5 · Actividades culturales y recreativas en Medellín.',
     focus: 'La propuesta incluye experiencias de lectura y juego dramático en bibliotecas, ludotecas y casas de la cultura.',
-    norm: 'Convención sobre los Derechos del Niño, artículo 31 · Derecho al juego y a la vida cultural.',
-    note: 'El documento presenta conjuntamente los laboratorios 4 y 5 y sus dos fichas; ambas están disponibles en los dos espacios.'
+    norm: 'Convención sobre los Derechos del Niño, artículo 31 · Derecho al juego y a la vida cultural.'
   },
   comunidad: {
     name: 'Sector religioso y comunitario', icon: '🤝', class: 'green',
@@ -140,7 +138,7 @@ const experienciasAdicionales = [
     articulation:'Servicio DIER y establecimiento de reclusión.'
   },
   {
-    id:'selva-ludoteca', lab:'ludoteca', n:'01', title:'Selva de susurros: expedición sensorial entre estantes y cuentos', dim:'Comunicativa y socioafectiva', age:'0 a 6 años',
+    id:'selva-ludoteca', lab:'cultura', n:'01', title:'Selva de susurros: expedición sensorial entre estantes y cuentos', dim:'Comunicativa y socioafectiva', age:'0 a 6 años',
     place:'Sala infantil de biblioteca o ludoteca con tapete y telas, de uso acordado con la institución.',
     situation:'El acceso limitado a libros y la idea de que la biblioteca es solo para quienes saben leer reducen los encuentros tempranos con la lectura.',
     question:'¿Cómo convertir la biblioteca en un lugar acogedor para jugar con libros, voces, texturas y sonidos?',
@@ -157,7 +155,7 @@ const experienciasAdicionales = [
     articulation:'Promoción de lectura y programación cultural de la biblioteca.'
   },
   {
-    id:'sombras-ludoteca', lab:'ludoteca', n:'02', title:'Linterna mágica: titiriteros de sombras en la ludoteca', dim:'Estética y corporal', age:'3 a 6 años',
+    id:'sombras-ludoteca', lab:'cultura', n:'02', title:'Linterna mágica: titiriteros de sombras en la ludoteca', dim:'Estética y corporal', age:'3 a 6 años',
     place:'Ludoteca o casa de la cultura con penumbra parcial, pantalla y espacio de movimiento.',
     situation:'Las niñas y los niños necesitan oportunidades para crear sus propias historias y experimentar con el cuerpo, la luz y las sombras.',
     question:'¿Cómo transformar la ludoteca en un teatro donde cada niño cree personajes e historias?',
@@ -243,12 +241,8 @@ const experienciasAdicionales = [
   }
 ];
 
-experienciasAdicionales.push(...experienciasAdicionales.filter(x => x.lab === 'ludoteca').map(x => ({
-  ...x, id: x.id.replace('-ludoteca', '-cultura'), lab: 'cultura'
-})));
-
 experienciasAdicionales.push({
-  id:'diversidad-ludoteca', lab:'ludoteca', section:'cultura', n:'03', title:'14.ª Fiesta de la Diversidad Cultural', dim:'Identidad y expresión cultural', age:'Niñas, niños y personas adultas',
+  id:'diversidad-ludoteca', lab:'cultura', n:'03', title:'14.ª Fiesta de la Diversidad Cultural', dim:'Identidad y expresión cultural', age:'Niñas, niños y personas adultas',
   place:'Parque de los Deseos, Medellín.',
   situation:'El 24 y 25 de octubre de 2026 se realizó la 14.ª Fiesta de la Diversidad Cultural, un evento de la Alcaldía de Medellín con entrada libre.',
   question:'¿Cómo pueden el juego y las experiencias culturales favorecer la identidad, la expresión y el reconocimiento del entorno?',

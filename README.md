@@ -15,7 +15,7 @@ El workflow ya incluye `pages: write`, `id-token: write` y el auto-enable de Pag
 - Formación 2005, 2019 y Licenciatura en curso 2026.
 - Aula Hospitalaria: 7 experiencias.
 - Entornos de protección: 3 experiencias.
-- Laboratorios de reclusión, ludoteca, cultura, comunidad, ruralidad, Fundación Raíces de colores, PIAR y virtualidad. Los laboratorios 4 y 5 comparten las fichas del documento.
+- Laboratorios de reclusión, ludoteca, cultura, comunidad, ruralidad, Fundación Raíces de colores, PIAR y virtualidad. La ludoteca presenta dos videos y el laboratorio de cultura reúne las tres fichas.
 - Videos de YouTube disponibles en los laboratorios correspondientes. El enlace de Raíces de colores es de edición y puede requerir autorización.
 - El laboratorio PIAR se presenta sin datos personales ni información de salud.
 - Fichas con situación, pregunta, propósito, actividades, materiales, duración, adaptaciones, evidencia, familia y cuidado.
