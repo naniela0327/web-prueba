@@ -70,6 +70,7 @@ body:before{
   transition:transform .5s ease;
 }
 .hero-image:hover img{transform:scale(1.025)}
+.portrait-card img{background:#d6c1eb;transform:scaleX(-1)}
 .scribble{
   filter:drop-shadow(0 5px 5px rgba(61,32,93,.10));
   animation:floaty 4s ease-in-out infinite;
